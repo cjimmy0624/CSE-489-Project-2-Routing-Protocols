@@ -1,6 +1,5 @@
 from simulator.node import Node
 import json
-MAX_COST = 50
 
 class Distance_Vector_Node(Node):
 
@@ -42,7 +41,7 @@ class Distance_Vector_Node(Node):
                 if link < best_distance:
                     best_distance = link
                     best_hop = vector
-            if best_distance < MAX_COST:
+            if best_distance < float('inf'):
                 new_vector[distance] = best_distance
                 new_next_hops[distance] = best_hop
 
